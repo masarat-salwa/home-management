@@ -46,7 +46,7 @@ HM.sec=document.body.getAttribute('data-sec')||'';
 HM.shell=function(){
  var main=HM.$('#app');var me=HM.me();
  var nav=HM.el('header',{class:'nav'},[HM.el('div',{class:'wrap in'},[
-  HM.el('a',{class:'brand',href:'index.html'},[HM.el('img',{src:'assets/img/logo.png',alt:'شعار المدرسة'}),HM.el('div',{},[HM.el('b',{text:'إدارة المنزل'}),HM.el('small',{text:'اختياري حر · HOS101 · الصف العاشر'})])]),
+  HM.el('a',{class:'brand',href:'index.html'},[HM.el('img',{src:'assets/img/logo.png',alt:'شعار المدرسة'}),HM.el('div',{},[HM.el('b',{text:'إدارة المنزل'}),HM.el('small',{text:'اختياري حر · EL101 · الصف العاشر'})])]),
   HM.el('nav',{class:'links','aria-label':'التنقل'},NAV.map(function(n){return HM.el('a',{href:n[2],class:HM.sec===n[0]?'on':''},[n[1]])})),
   HM.el('span',{class:'sp'}),
   HM.el('span',{class:'off'},[HM.el('i'),'يعمل بدون إنترنت']),
@@ -55,7 +55,7 @@ HM.shell=function(){
  var tape=HM.el('div',{class:'tape'});
  var foot=HM.el('footer',{class:'foot'},[HM.el('div',{class:'tape'}),HM.el('div',{class:'wrap in'},[
   HM.el('img',{src:'assets/img/logo.png',alt:''}),
-  HM.el('div',{class:'m'},[HM.el('b',{text:'ثانوية سلوى - نظام المسارات'}),HM.el('br'),'قسم الاقتصاد المنزلي · منطقة حولي التعليمية · وزارة التربية - دولة الكويت',HM.el('br'),'المصدر: كتاب «إدارة المنزل» HOS101 للصف العاشر · ',HM.el('a',{href:'about.html',style:'text-decoration:underline',text:'عن الموقع'})]),
+  HM.el('div',{class:'m'},[HM.el('b',{text:'ثانوية سلوى - نظام المسارات'}),HM.el('br'),'قسم الاقتصاد المنزلي · منطقة حولي التعليمية · وزارة التربية - دولة الكويت',HM.el('br'),'المصدر: كتاب «إدارة المنزل» (EL101) للصف العاشر · ',HM.el('a',{href:'about.html',style:'text-decoration:underline',text:'عن الموقع'})]),
   HM.el('div',{class:'cr'},[HM.el('span',{text:'المديرة: أ. شريفة الصقر'}),HM.el('span',{text:'إعداد: أ. بروج م. شعيب'})])
  ])]);
  var tabs=HM.el('nav',{class:'tabs','aria-label':'التنقل السريع'},TABS.map(function(n){return HM.el('a',{href:n[2],class:HM.sec===n[0]?'on':'',html:ICONS[n[0]]+'<span>'+n[1]+'</span>'})}));
