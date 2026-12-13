@@ -113,17 +113,17 @@ function lesson(){
 }
 /* ================= الكتاب ================= */
 function book(){
- HM.head('الكتاب');var main=$('#app');var first=68,last=87,cur=+HM.q('p')||68,zoom=1;
+ HM.head('الكتاب');var main=$('#app');var first=0,last=89,cur=+HM.q('p')||0,zoom=1; /* الكتاب كاملًا: 0 = الغلاف … 89 = الغلاف الخلفي */
  main.appendChild(HM.crumb([['البيت','index.html'],['الكتاب']]));
  var img=el('img',{alt:'',style:'transition:none'}),seen=HM.me().b;
  var lbl=el('b',{style:'font-family:DG Bebo;font-weight:400;font-size:1.4rem'});
  var thumbs=el('div',{class:'thumbs'});
- function go(n){cur=Math.max(first,Math.min(last,n));img.src='assets/book/p'+cur+'.jpg';img.alt='صفحة '+cur;img.style.maxHeight=(78*zoom)+'vh';lbl.textContent='صفحة '+cur;seen[cur]=1;HM.persist();
+ function go(n){cur=Math.max(first,Math.min(last,n));img.src='assets/book/p'+cur+'.jpg';img.alt='صفحة '+cur;img.style.maxHeight=(78*zoom)+'vh';lbl.textContent=cur===first?'الغلاف':cur===last?'الغلاف الخلفي':'صفحة '+cur;seen[cur]=1;HM.persist();
   HM.$$('button',thumbs).forEach(function(b){var p=+b.textContent;b.className=(p===cur?'on':(seen[p]?'seen':''))})}
  for(var p=first;p<=last;p++)(function(p){thumbs.appendChild(el('button',{text:p,onclick:function(){go(p)}}))})(p);
  var tb=el('div',{class:'tb2'},[el('div',{class:'zoomb'},[el('button',{class:'btn alt sm',onclick:function(){zoom=Math.max(.6,zoom-.2);go(cur)}},['–']),el('button',{class:'btn alt sm',onclick:function(){zoom=Math.min(2,zoom+.2);go(cur)}},['+'])]),lbl,el('div',{class:'zoomb'},[el('button',{class:'btn gold sm',onclick:function(){go(cur+1)}},['التالية ←']),el('button',{class:'btn gold sm',onclick:function(){go(cur-1)}},['→ السابقة'])])]);
  var bk=el('div',{class:'bk'},[tb,el('div',{class:'pg',style:'overflow:auto'},[img])]);
- main.appendChild(el('div',{class:'wrap'},[el('div',{class:'bookv'},[bk,el('div',{},[el('div',{class:'card'},[el('h3',{style:'font-size:1.5rem;color:var(--plum)',text:'صفحات الوحدة'}),el('p',{style:'font-size:.88rem',text:'من الصفحة 68 إلى 87 من كتاب إدارة المنزل.'}),thumbs])])])]));
+ main.appendChild(el('div',{class:'wrap'},[el('div',{class:'bookv'},[bk,el('div',{},[el('div',{class:'card'},[el('h3',{style:'font-size:1.5rem;color:var(--plum)',text:'صفحات الكتاب'}),el('p',{style:'font-size:.88rem',text:'كتاب إدارة المنزل كاملًا من الغلاف إلى الغلاف (90 صفحة).'}),thumbs])])])]));
  document.addEventListener('keydown',function(e){if(e.key==='ArrowLeft')go(cur+1);if(e.key==='ArrowRight')go(cur-1)});
  go(cur);
 }
