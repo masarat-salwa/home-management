@@ -56,7 +56,7 @@ HM.shell=function(){
  var foot=HM.el('footer',{class:'foot'},[HM.el('div',{class:'tape'}),HM.el('div',{class:'wrap in'},[
   HM.el('img',{src:'assets/img/logo.png',alt:''}),
   HM.el('div',{class:'m'},[HM.el('b',{text:'ثانوية سلوى - نظام المسارات'}),HM.el('br'),'قسم الاقتصاد المنزلي · منطقة حولي التعليمية · وزارة التربية - دولة الكويت',HM.el('br'),'المصدر: كتاب «إدارة المنزل» (EL101) للصف العاشر · ',HM.el('a',{href:'about.html',style:'text-decoration:underline',text:'عن الموقع'})]),
-  HM.el('div',{class:'cr'},[HM.el('span',{text:'المديرة: أ. شريفة الصقر'}),HM.el('span',{text:'المديرات المساعدات: أ. إيمان عبدالوهاب جاسم عبدالله / أ. معالي عواد حربي الحيص'}),HM.el('span',{text:'إعداد: أ. بروج م. شعيب'})])
+  HM.el('div',{class:'cr'},[HM.el('span',{text:'المديرة: أ. شريفة عبدالعزيز سعود الصقر'}),HM.el('span',{text:'المديرات المساعدات: أ. إيمان عبدالوهاب جاسم عبدالله / أ. معالي عواد حربي الحيص'}),HM.el('span',{text:'إعداد: أ. بروج م. شعيب'})])
  ])]);
  var tabs=HM.el('nav',{class:'tabs','aria-label':'التنقل السريع'},TABS.map(function(n){return HM.el('a',{href:n[2],class:HM.sec===n[0]?'on':'',html:ICONS[n[0]]+'<span>'+n[1]+'</span>'})}));
  document.body.insertBefore(nav,main);document.body.insertBefore(tape,main);
