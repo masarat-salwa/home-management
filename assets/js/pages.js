@@ -11,7 +11,7 @@ function nextLesson(){var all=HM.lessonsAll();for(var i=0;i<all.length;i++)if(!H
 function home(){
  HM.head('الرئيسية');var main=$('#app'),st=HM.stats(),nx=nextLesson();
  var hero=el('section',{class:'hero'},[el('div',{class:'wrap'},[el('div',{class:'top'},[
-  el('div',{},[el('div',{class:'kick',text:'كتاب تفاعلي للصف العاشر'}),
+  el('div',{},[el('div',{class:'kick',text:'كتاب تفاعلي للمرحلة التأسيسية المشتركة'}),
    el('h1',{html:'أهلًا بك في <em>بيت</em> الإدارة'}),
    el('p',{class:'d',text:'اكتشف غرف البيت واحدة واحدة: كل غرفة وحدة من كتاب إدارة المنزل، فيها شرح وأمثلة وتطبيقات وألعاب وأوراق عمل.'}),
    el('div',{class:'chips'},[chip(D.units.length+' وحدات'),chip(st.L+' دروس'),chip(st.G+' ألعاب'),chip(st.W+' أوراق عمل')])]),
@@ -163,7 +163,7 @@ function about(){
    el('div',{class:'stitch',style:'margin:.8rem 0'}),
    el('p',{text:'المديرة: أ. شريفة عبدالعزيز سعود الصقر'}),el('p',{text:'المديرات المساعدات: أ. إيمان عبدالوهاب جاسم عبدالله / أ. معالي عواد حربي الحيص'}),el('p',{text:'إعداد: أ. بروج م. شعيب'}),
    el('div',{class:'stitch',style:'margin:.8rem 0'}),
-   el('p',{text:'المحتوى مبني على كتاب «إدارة المنزل» (اختياري حر · EL101) للصف العاشر، الصفحات 68 – 87.'}),
+   el('p',{text:'المحتوى مبني على كتاب «إدارة المنزل» (اختياري حر · EL101) للمرحلة التأسيسية المشتركة، الصفحات 68 – 87.'}),
    el('p',{text:'الموقع يعمل دون إنترنت: افتح الملف index.html مباشرة من الفلاشة أو من أي مجلد. تُحفظ نتائج الطلاب في المتصفح على الجهاز نفسه.'}),
    el('p',{text:'لا يتضمن الموقع اختبارات ولا أصواتًا ولا محاكاة.'})])]));
 }
