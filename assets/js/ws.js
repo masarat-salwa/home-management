@@ -8,7 +8,7 @@ function sheet(w,mode){
  var rnd=HM.seeded(w.id),scr=mode==='screen',key=mode==='key';
  var checks=[];
  var root=el('div',{class:'sheet'+(key?' showkey':'')});
- root.appendChild(el('div',{class:'sh'},[el('img',{src:'assets/img/logo.png',alt:''}),el('div',{},[el('h2',{text:'ورقة عمل: '+w.t}),el('small',{text:'ثانوية سلوى - نظام المسارات · قسم الاقتصاد المنزلي · إدارة المنزل (HOS101) · الصف العاشر'})])]));
+ root.appendChild(el('div',{class:'sh'},[el('img',{src:'assets/img/logo.png',alt:''}),el('div',{},[el('h2',{text:'ورقة عمل: '+w.t}),el('small',{text:'ثانوية سلوى - نظام المسارات · قسم الاقتصاد المنزلي · إدارة المنزل (EL101) · الصف العاشر'})])]));
  root.appendChild(el('div',{class:'fl'},[el('div',{},['الاسم: ',scr?el('input',{placeholder:'اكتب اسمك',value:HM.S.cur==='زائر'?'':HM.S.cur,'aria-label':'الاسم'}):el('span')]),el('div',{},['الصف: ',scr?el('input',{placeholder:'10 /',size:'6','aria-label':'الصف'}):el('span')]),el('div',{},['التاريخ: ',scr?el('input',{placeholder:'  /  /',size:'8','aria-label':'التاريخ'}):el('span')])]));
  w.q.forEach(function(q,qi){
   var box=el('div',{class:'qi'}),h=el('div',{class:'qh'},[el('b',{text:qi+1}),el('span',{text:q.h})]);box.appendChild(h);var body=el('div',{class:'qb'+(q.k==='order'&&q.i.length>=5?' two':'')});box.appendChild(body);
