@@ -113,7 +113,7 @@ function lesson(){
 }
 /* ================= الكتاب ================= */
 function book(){
- HM.head('الكتاب');var main=$('#app');var first=0,last=89,cur=+HM.q('p')||0,zoom=1; /* الكتاب كاملًا: 0 = الغلاف … 89 = الغلاف الخلفي */
+ HM.head('الكتاب');var main=$('#app');var first=0,last=69,cur=+HM.q('p')||0,zoom=1; /* كتاب الطالبة الرسمي كاملًا: 0 = الغلاف … 69 = الغلاف الخلفي (رقم الصورة = رقم الصفحة المطبوعة) */
  main.appendChild(HM.crumb([['البيت','index.html'],['الكتاب']]));
  var img=el('img',{alt:'',style:'transition:none'}),seen=HM.me().b;
  var lbl=el('b',{style:'font-family:DG Bebo;font-weight:400;font-size:1.4rem'});
@@ -123,7 +123,7 @@ function book(){
  for(var p=first;p<=last;p++)(function(p){thumbs.appendChild(el('button',{text:p,onclick:function(){go(p)}}))})(p);
  var tb=el('div',{class:'tb2'},[el('div',{class:'zoomb'},[el('button',{class:'btn alt sm',onclick:function(){zoom=Math.max(.6,zoom-.2);go(cur)}},['–']),el('button',{class:'btn alt sm',onclick:function(){zoom=Math.min(2,zoom+.2);go(cur)}},['+'])]),lbl,el('div',{class:'zoomb'},[el('button',{class:'btn gold sm',onclick:function(){go(cur+1)}},['التالية ←']),el('button',{class:'btn gold sm',onclick:function(){go(cur-1)}},['→ السابقة'])])]);
  var bk=el('div',{class:'bk'},[tb,el('div',{class:'pg',style:'overflow:auto'},[img])]);
- main.appendChild(el('div',{class:'wrap'},[el('div',{class:'bookv'},[bk,el('div',{},[el('div',{class:'card'},[el('h3',{style:'font-size:1.5rem;color:var(--plum)',text:'صفحات الكتاب'}),el('p',{style:'font-size:.88rem',text:'كتاب إدارة المنزل كاملًا من الغلاف إلى الغلاف (90 صفحة).'}),thumbs])])])]));
+ main.appendChild(el('div',{class:'wrap'},[el('div',{class:'bookv'},[bk,el('div',{},[el('div',{class:'card'},[el('h3',{style:'font-size:1.5rem;color:var(--plum)',text:'صفحات الكتاب'}),el('p',{style:'font-size:.88rem',text:'كتاب الطالبة الرسمي «إدارة المنزل» كاملًا من الغلاف إلى الغلاف (70 صفحة).'}),thumbs])])])]));
  document.addEventListener('keydown',function(e){if(e.key==='ArrowLeft')go(cur+1);if(e.key==='ArrowRight')go(cur-1)});
  go(cur);
 }
