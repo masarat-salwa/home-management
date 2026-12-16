@@ -44,7 +44,7 @@ function home(){
 function lessons(){
  HM.head('الدروس');var main=$('#app');
  main.appendChild(HM.crumb([['البيت','index.html'],['الدروس']]));
- var w=el('div',{class:'wrap sec'},[el('div',{class:'h2',html:'خريطة <em>الدروس</em>'}),el('div',{class:'sub',text:'خمس وحدات وثمانية عشر درسًا من كتاب إدارة المنزل.'})]);
+ var w=el('div',{class:'wrap sec'},[el('div',{class:'h2',html:'خريطة <em>الدروس</em>'}),el('div',{class:'sub'},['خمس وحدات وثمانية عشر درسًا: تقسيم الموقع لموضوعات الكتاب. ومن صفحات الكتاب أيضًا: ',el('a',{style:'text-decoration:underline;font-weight:700',href:'book.html?p=11',text:'المقدمة ص 11'}),' · ',el('a',{style:'text-decoration:underline;font-weight:700',href:'book.html?p=13',text:'المعايير ص 13'}),' · ',el('a',{style:'text-decoration:underline;font-weight:700',href:'book.html?p=66',text:'التقويم النهائي ص 66 – 67'}),' · ',el('a',{style:'text-decoration:underline;font-weight:700',href:'book.html?p=68',text:'المراجع ص 68'})])]);
  D.units.forEach(function(u){
   var c=el('div',{class:'card',style:'margin-top:1.6rem'},[el('h3',{style:'font-size:1.9rem;color:'+u.color,text:u.id+' · '+u.t}),el('p',{class:'sub',text:u.intro}),el('div',{class:'stitch',style:'margin:.8rem 0'})]);
   u.lessons.forEach(function(l,i){c.appendChild(el('a',{class:'lst',href:'lesson.html?l='+l.id,style:'display:block;margin:.4rem 0'},[el('span',{style:'display:flex;gap:.8rem;align-items:center;background:var(--ivory);border:2px solid var(--ink);border-radius:1rem;padding:.3rem 1rem;font-weight:700'},[el('b',{style:'width:2rem;height:2rem;border-radius:50%;display:grid;place-items:center;color:#fff;background:'+(HM.me().l[l.id]?'var(--ok)':u.color),text:HM.me().l[l.id]?'✓':(i+1)}),l.t,el('small',{style:'margin-inline-start:auto;font-weight:400',text:'صفحة '+l.pg[0]})])]))});
@@ -163,7 +163,7 @@ function about(){
    el('div',{class:'stitch',style:'margin:.8rem 0'}),
    el('p',{text:'المديرة: أ. شريفة عبدالعزيز سعود الصقر'}),el('p',{text:'المديرات المساعدات: أ. إيمان عبدالوهاب جاسم عبدالله / أ. معالي عواد حربي الحيص'}),el('p',{text:'إعداد: أ. بروج م. شعيب'}),
    el('div',{class:'stitch',style:'margin:.8rem 0'}),
-   el('p',{text:'المحتوى مبني على كتاب «إدارة المنزل» (اختياري حر · EL101) للمرحلة التأسيسية المشتركة، الصفحات 68 – 87.'}),
+   el('p',{text:'المحتوى مبني على كتاب الطالب «إدارة المنزل» (اختياري حر · HOS101) للمرحلة التأسيسية المشتركة، الصفحات 11 – 68، مع أنشطة صفية من «الجزء الأول» في دليل المعلم الرسمي (ص 67 – 88). تقسيم الوحدات والدروس واسم «بيت الإدارة» من إعداد الموقع.'}),
    el('p',{text:'الموقع يعمل دون إنترنت: افتح الملف index.html مباشرة من الفلاشة أو من أي مجلد. تُحفظ نتائج الطلاب في المتصفح على الجهاز نفسه.'}),
    el('p',{text:'لا يتضمن الموقع اختبارات ولا أصواتًا ولا محاكاة.'})])]));
 }
