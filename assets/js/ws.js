@@ -66,7 +66,7 @@ function sheet(w,mode){
   }
   root.appendChild(box);
  });
- root.appendChild(el('div',{class:'ft'},[el('span',{text:'تصميم وإعداد: أ. بروج شعيب'}),el('span',{text:'قسم الاقتصاد المنزلي · منطقة حولي التعليمية'})]));
+ root.appendChild(el('div',{class:'ft'},[el('span',{text:'قسم الاقتصاد المنزلي · منطقة حولي التعليمية'})]));
  root.checks=checks;return root;
 }
 function list(){
